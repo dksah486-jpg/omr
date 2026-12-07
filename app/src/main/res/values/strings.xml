@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">OMR Scanner</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_answer_key">Answer Key</string>
+    <string name="nav_result">Result</string>
+
+    <string name="hero_title">OMR Sheet Scanner</string>
+    <string name="hero_subtitle">Photo scan karo, A/B/C/D gole padho aur Answer Key se instant result pao</string>
+
+    <string name="btn_camera_capture">Camera</string>
+    <string name="btn_gallery_pick">Gallery Photo</string>
+    <string name="btn_change_photo">Change Photo</string>
+    <string name="btn_scan_and_grade">Scan &amp; Grade OMR</string>
+    <string name="btn_scanning_progress">Reading OMR Bubbles…</string>
+    <string name="btn_retry_scan">Retry Scan</string>
+
+    <string name="empty_sheet_title">Upload or Capture OMR Sheet</string>
+    <string name="empty_sheet_hint">Ensure bright, even lighting and keep all 4 corners of the sheet clearly visible.</string>
+
+    <string name="label_question_count">Total Questions</string>
+    <string name="label_negative_marking">Negative Marking</string>
+    <string name="label_answer_key_status_ready">%1$d / %2$d Keys Set</string>
+    <string name="label_answer_key_status_empty">Answer Key Not Set — Tap to Enter</string>
+
+    <string name="answer_key_title">Answer Key</string>
+    <string name="answer_key_subtitle">Paste key text or tap A/B/C/D bubbles below</string>
+    <string name="answer_key_input_label">Yahan Answer Key likho</string>
+    <string name="answer_key_input_placeholder">Example: 1:A, 2:B, 3:C… ya ABCDABCD…</string>
+    <string name="btn_clear_key">Clear</string>
+    <string name="label_interactive_grid">Tap-to-Set Answer Key Grid</string>
+
+    <string name="result_empty_title">No OMR Scan Yet</string>
+    <string name="result_empty_hint">Scan an OMR sheet photo from the Scan tab to see your marks and Galat Questions.</string>
+    <string name="btn_go_to_scan">Go to Scan</string>
+
+    <string name="label_formatted_report">Formatted Summary</string>
+    <string name="btn_copy_result">Copy</string>
+    <string name="btn_share_result">Share</string>
+    <string name="msg_result_copied">Result copied to clipboard</string>
+    <string name="label_review_breakdown">Question Review (Tap bubble to fix)</string>
+
+    <string name="filter_all">All</string>
+    <string name="filter_wrong">Galat</string>
+    <string name="filter_correct">Correct</string>
+    <string name="filter_left">Left</string>
+
+    <string name="status_correct">Correct</string>
+    <string name="status_wrong">Galat</string>
+    <string name="status_left">Left</string>
+    <string name="status_no_key">No Key</string>
+
+    <string name="camera_permission_denied">Camera permission is needed to snap OMR sheets. You can still pick a photo from Gallery.</string>
+    <string name="cd_omr_preview">Selected OMR sheet preview</string>
+    <string name="cd_clear_photo">Remove selected photo</string>
+</resources>

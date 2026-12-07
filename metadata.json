@@ -1,0 +1,6 @@
+{
+  "name": "OMR Scanner",
+  "description": "Scan OMR sheet photos, detect filled A/B/C/D bubbles, compare against an answer key, and view marks and wrong questions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
